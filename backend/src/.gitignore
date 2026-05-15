@@ -1,0 +1,4 @@
+# Java build
+/target/
+*.class
+**/target/
